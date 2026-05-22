@@ -1,7 +1,7 @@
 
 with source as (
 
-    select * from {{ source('src', 'orders2') }}
+    select * from {{ source('src', 'orders') }}
 
 ),
 
